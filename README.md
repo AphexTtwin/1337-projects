@@ -3,7 +3,7 @@
 <!-- Animated banner: place an animated GIF at assets/banner.gif -->
 ![banner](assets/banner.gif)
 
-Hi — I'm AphexTtwin. This repository is my 1337 portfolio: a curated journey from C basics to systems, graphics, and networking. Clean, focused, and with a splash of animation to make it pop.
+Hi — I'm Hamza Allaoui. This repository is my 1337 portfolio: a curated journey from C basics to systems, graphics, and networking. Clean, focused, and with a splash of animation to make it pop.
 
 [![Language: C](https://img.shields.io/badge/language-C-007ACC?style=flat-square)](#) [![1337 Spirit](https://img.shields.io/badge/1337-Spirit-%239b59b6?style=flat-square)](#)
 
