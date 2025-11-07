@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+*.a
+*.so
+
+# Executables
+*.out
+*.exe
+a.out
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test files
+*.test
+test_output/
+
+# Dependency files
+*.d
+
+# Core dumps
+core
+vgcore.*
