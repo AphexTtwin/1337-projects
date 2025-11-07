@@ -245,7 +245,7 @@ int has_duplicates(int *array, int size);
 
 ## 📂 Project Files
 
-- `push_swap.c` - Main program
+- `main.c` - Main program
 - `operations.c` - Stack operations (sa, pb, etc.)
 - `algorithm.c` - Sorting algorithm
 - `parsing.c` - Input validation and parsing

@@ -308,7 +308,7 @@ timeout 10 ./philo 5 800 200 200
 
 ## 📂 Project Files
 
-- `philo.c` - Main program
+- `main.c` - Main program
 - `init.c` - Initialization
 - `routine.c` - Philosopher routine
 - `monitor.c` - Death monitoring
@@ -329,7 +329,7 @@ valgrind --tool=drd ./philo 4 410 200 200
 # Print philosopher states and timing information
 
 # Use thread sanitizer
-gcc -fsanitize=thread -g philo.c
+gcc -fsanitize=thread -g main.c
 ```
 
 ## 🏁 Success Criteria
