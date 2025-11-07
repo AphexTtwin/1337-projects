@@ -54,4 +54,4 @@ Open an issue or PR to suggest improvements or request demos.
 
 ---
 
-Thanks for visiting — want me to (A) generate a ready-to-commit optimized GIF for the banner, or (B) add the first map-parsing helper to cub3D next?  
+Thanks for visiting
